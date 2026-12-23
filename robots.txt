@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://barbatul-ancora.vercel.app/sitemap.xml
