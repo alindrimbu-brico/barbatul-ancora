@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://barbatul-ancora.vercel.app/" />
   <meta property="og:title" content="The Anchor — Bărbatul Adevărat în Haos" />
   <meta property="og:description" content="Bărbatul adevărat nu fuge de umbrele tale. Eseul, cele 3 legi și scenarii concrete de prezență matură." />
-  <meta property="og:image" content="https://barbatul-ancora.vercel.app/images/barbat-adevarat.webp" />
+  <meta property="og:image" content="https://barbatul-ancora.vercel.app/images/hero-cover.webp" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -209,6 +209,30 @@
       transition: border-color 0.2s;
     }
     .btn-ghost:hover { border-color: #fff; }
+    .hero-cover-frame {
+      max-width: 820px;
+      margin: 44px auto 0;
+      padding: 12px;
+      border: 1px solid rgba(138, 28, 20, 0.5);
+      background: rgba(10, 10, 13, 0.9);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.6);
+    }
+    .hero-cover-frame img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .hero-cover-cap {
+      padding: 12px 6px 2px;
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #B3AEA6;
+    }
+    .hero-cover-cap span:last-child { color: #D4544A; }
 
     /* Sections */
     .sec { padding: 100px 0; border-top: 1px solid var(--border); position: relative; }
@@ -500,6 +524,13 @@
           <a href="#haos" class="btn-red">Citește Eseul</a>
           <a href="#legi" class="btn-ghost">Cele 3 Legi</a>
         </div>
+        <figure class="hero-cover-frame">
+          <img src="/images/hero-cover.webp" alt="Ancoră de fier lângă un felinar aprins pe digul de piatră în furtună — prezența matură" width="1280" height="720" fetchpriority="high" />
+          <figcaption class="hero-cover-cap">
+            <span>THE ANCHOR · BĂRBATUL ADEVĂRAT ÎN HAOS</span>
+            <span>COLECȚIA SURYA</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -622,6 +653,7 @@
       <div class="footer-top">
         <div class="brand">THE ANCHOR · Bărbatul Adevărat în Haos</div>
         <div class="sibling-row">
+          <a href="https://surya.ro/aplicatii/" class="chip">Colecția Surya →</a>
           <a href="https://spatiul-deschis.vercel.app/" class="chip">Spațiul Deschis →</a>
           <a href="https://the-true-man.vercel.app/" class="chip">The True Man →</a>
           <a href="https://codul-virtus.vercel.app/" class="chip">Virtus Protocol →</a>
